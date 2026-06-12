@@ -1,0 +1,5 @@
+interface:
+  display_name: "CET-6 Vocabulary"
+  short_description: "Explain CET-6 words and log them."
+  default_prompt: "Use $cet6-vocabulary-memory to explain this CET-6 word in Chinese and record it in my Excel vocabulary log."
+
