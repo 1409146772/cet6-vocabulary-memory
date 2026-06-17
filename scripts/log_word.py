@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Log a CET-6 word to a daily-sheet Excel workbook without duplicates."""
+"""Log an English word to a daily-sheet Excel workbook without duplicates."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from pathlib import Path
 from openpyxl import Workbook, load_workbook
 
 
-DEFAULT_WORKBOOK = Path(r"C:\Users\LuZIyu\Documents\英语学习\六级单词记录.xlsx")
+DEFAULT_WORKBOOK = Path(r"C:\Users\LuZIyu\Documents\英语学习\单词记录.xlsx")
 WORD_RE = re.compile(r"^[A-Za-z][A-Za-z'\- ]{0,63}$")
 PHONETIC_COLUMN = 2
 MEANING_COLUMN = 8
